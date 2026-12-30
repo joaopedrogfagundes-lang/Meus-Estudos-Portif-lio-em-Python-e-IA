@@ -1,2 +1,15 @@
-# Meus-Estudos-Portif-lio-em-Python-e-IA
-"Este repositório é uma coletânea de meus estudos em Python, desde funções básicas, lógica de programação, exercícios praticados e sistemas prontos. Também contém arquivos que eu fiz totalmente pilotando a Inteligência artificial do zero pra construir soluções do zero pra meus projetos!"
+# Estudos e Automações em Python
+
+Repositório criado para documentar minha evolução em Python, reunindo exercícios práticos, análises de dados e automações desenvolvidas durante meus cursos iniciais.
+
+## Estrutura do Repositório
+
+- **01-fundamentos-basicos:** Exercícios de lógica, estruturas de repetição, condições e funções.
+- **02-analise-de-dados:** Manipulação e análise de tabelas usando `pandas`.
+- **03-automacoes:** Scripts criados para automatizar tarefas repetitivas.
+- **04-projetos-extras:** Desafios e melhorias feitas por conta própria além das aulas.
+
+## Tecnologias
+- Python 3
+- Pandas
+- VS Code / PyCharm
